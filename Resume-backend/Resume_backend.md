@@ -6,7 +6,7 @@ linkedin.com/in/SoulByte07 | github.com/SoulByte07
 ---
 
 ## KEY SKILLS
-- Backend & API: Python, FastAPI, REST API design, SQLAlchemy 2.0, Alembic, pytest
+- Backend & API: Python, Golang, FastAPI, REST API design, SQLAlchemy 2.0, Alembic, pytest
 - Database: PostgreSQL, SQL, MySQL, SQLAlchemy ORM
 - Tools & DevOps: Git, GitHub Actions, Docker, Docker Compose, Linux, Bash
 - Cloud & Infrastructure: AWS (EC2, RDS, Lambda), Terraform
@@ -47,3 +47,4 @@ CGPA: 8.5/10
 ## ACHIEVEMENTS
 - TCS Digital Systems Engineer Offer: Secured TCS Digital Systems Engineer placement offer through competitive on-campus recruitment.
 - NPTEL Gold Medalist -- Cyber Security: Awarded Elite + Gold Medal certification by NPTEL/IIT in Cyber Security (Top Percentile).
+
