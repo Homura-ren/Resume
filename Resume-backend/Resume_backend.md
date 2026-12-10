@@ -1,43 +1,44 @@
 ---
-Soul
+Homura
 Backend Engineer
-SoulByte07@protonmail.com
-linkedin.com/in/SoulByte07 | github.com/SoulByte07
+Homura@protonmail.com
+linkedin.com/in/Homura | github.com/homura-ren
 ---
 
 ## KEY SKILLS
-- Backend & API: Python, Golang, FastAPI, REST API design, SQLAlchemy 2.0, Alembic, pytest
-- Database: PostgreSQL, SQL, MySQL, SQLAlchemy ORM
+- Backend & API: Python, FastAPI, REST API design, Idempotency, Concurrency Control, SQLAlchemy 2.0, Alembic, pytest, CI/CD
+- Database: PostgreSQL, MySQL, SQL
 - Tools & DevOps: Git, GitHub Actions, Docker, Docker Compose, Linux, Bash
-- Cloud & Infrastructure: AWS (EC2, RDS, Lambda), Terraform
+- Cloud & Infrastructure: AWS (EC2, RDS, Lambda), Terraform, LocalStack
+- Languages: Python, Golang
 
 ---
 
 ## PROJECTS
 
-### RankGuard – Async Transaction Processor & Leaderboard (https://github.com/SoulByte07/RankGuard)
-> Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest
-- Guaranteed exactly-once transaction processing across 4 database tables by building an async FastAPI backend with idempotency keys and per-user concurrency locks.
-- Enabled multi-factor scoring across 3 transaction types (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
-- Streamlined deployment and schema consistency by containerizing with Docker Compose and automating PostgreSQL migrations via Alembic, validated by 8 tests.
-
-### Multi-Cloud Cost Hygiene Automation (https://github.com/SoulByte07/Multi-Cloud-Cost-Hygiene-Automation)
-> LocalStack, Terraform, Python, GitHub Actions, AWS (EC2, EBS, S3, VPC)
-- Eliminated recurring cloud infrastructure costs during development by building a local-first cost detection workflow with LocalStack and Terraform, removing dependency on real AWS environments.
-- Reduced risk of orphaned cloud resources by building a Python janitor CLI that detects 3 categories of idle assets (unattached EBS, stopped EC2, unassociated EIPs) with dry-run safety and Protected-tag skip.
-- Standardized infrastructure validation across 7 pipeline stages by implementing a GitHub Actions CI/CD workflow automating Terraform checks and janitor reporting.
-
-### AWS Scalable Web Architecture (Vocal4Local Migration) (https://github.com/SoulByte07/AWS-Scalable-Web-Architecture)
+### AWS Scalable Web Architecture (Vocal4Local Migration) (https://github.com/homura-ren/AWS-Scalable-Web-Architecture)
 > AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ), Terraform, SOPS
-- Eliminated 4 critical business risks (downtime, latency, data exposure, traffic surges) by migrating a legacy monolithic application to a 3-tier AWS architecture with Multi-AZ redundancy across 2 Availability Zones and global edge caching.
-- Isolated application and database tiers across 3 private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
-- Reduced page load times for global users by serving static assets through CloudFront edge caching across 400+ points of presence.
+- Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across 2 Availability Zones.
+- Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
+- Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
+
+### AWS Cost Hygiene & FinOps Automation (https://github.com/homura-ren/Multi-Cloud-Cost-Hygiene-Automation)
+> LocalStack, Terraform, Python, GitHub Actions, AWS (EC2, EBS, S3, VPC)
+- Enabled zero-cost local infrastructure testing by emulating EC2, EBS, S3, and VPC workflows with LocalStack and Terraform prior to AWS deployment.
+- Reduced risk of orphaned cloud resources by building a Python janitor CLI that detects idle assets (unattached EBS, stopped EC2, unassociated EIPs) with dry-run safety and Protected-tag skip.
+- Automated `terraform fmt`, `validate`, `tflint`, and dry-run janitor audits in GitHub Actions, blocking misconfigured or untagged resource changes before merge.
+
+### RankGuard – Async Transaction Processor & Leaderboard (https://github.com/homura-ren/RankGuard)
+> Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest
+- Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (`SELECT FOR UPDATE`) in an async FastAPI service.
+- Enabled multi-factor scoring (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
+- Automated schema migrations with Alembic across Docker Compose environments and built an integration test suite verifying race-condition safety and rollback behavior.
 
 ---
 
 ## EDUCATION
-B.Tech in Computer Science and Engineering SRKR Engineering College, Andhra Pradesh, India 2023-2027
-CGPA: 8.5/10
+B.Tech in Computer Science and Engineering, SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)
+CGPA: 8.5/10 | Open to Relocation
 
 ## CERTIFICATIONS
 - AI-Powered Cloud Engineer & AWS Cloud Fundamentals -- EduSkills Foundation
@@ -45,6 +46,5 @@ CGPA: 8.5/10
 - Advanced SQL -- HackerRank | Google Project Management -- Coursera
 
 ## ACHIEVEMENTS
-- TCS Digital Systems Engineer Offer: Secured TCS Digital Systems Engineer placement offer through competitive on-campus recruitment.
+- TCS Digital Systems Engineer Offer -- Secured through competitive on-campus recruitment (Top-tier package).
 - NPTEL Gold Medalist -- Cyber Security: Awarded Elite + Gold Medal certification by NPTEL/IIT in Cyber Security (Top Percentile).
-

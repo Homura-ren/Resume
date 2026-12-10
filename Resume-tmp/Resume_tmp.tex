@@ -38,18 +38,14 @@
     \faLinkedin\ \href{https://linkedin.com/in/mohankiran07}{linkedin.com/in/mohankiran07} \ | \ \faGithub\ \href{https://github.com/SoulByte07}{github.com/SoulByte07}
 \end{center}
 
-% Key Skills - Aligned to Qualcomm SW Intern JD, with Go and C (no C++ unless specified)
 \section{Key Skills}
 \begin{itemize}
-    \item \textbf{Programming Languages:} Python, JavaScript, Go, C, SQL, MySQL
-    \item \textbf{Multimedia Technologies:} Audio and Video codecs, Image Processing
-    \item \textbf{Wireless Modem Technologies:} 4G, WiFi, Bluetooth, Self-Organizing Networks
-    \item \textbf{Platform Level SW:} Linux, Android, Windows, Board Support Packages
-    \item \textbf{IOT Technologies:} Connected Cameras, Smart Assistants, Drones, Virtual Reality, Augmented Reality
-    \item \textbf{OS Concepts \& Data Structures:} Linux/UNIX, Linux Drivers, Linux Kernel Development
-    \item \textbf{Protocols:} TCP/UDP/IP/SIP/RTP, Multimedia technologies including Audio, Video, Imaging
-    \item \textbf{Analytical \& Problem Solving:} Excellent analytical and problem solving skills
-    \item \textbf{Communication:} Good verbal and written communication skill
+    \item \textbf{Backend \& API:} Python, Golang, FastAPI, REST API design, SQLAlchemy 2.0, Alembic, pytest
+    \item \textbf{Database:} PostgreSQL, SQL, MySQL, SQLAlchemy ORM
+    \item \textbf{Cloud \& Infrastructure:} AWS (EC2, RDS, Lambda, VPC, CloudFront, ALB, ASG, Route 53), Terraform, LocalStack, Docker, Docker Compose
+    \item \textbf{Security \& DevOps:} SOPS (secrets management), GitHub Actions CI/CD, Linux, Bash, WAF, Multi-AZ architecture
+    \item \textbf{AI-Assisted Development:} Daily user of Cursor, GitHub Copilot, Claude Code -- build, debug, and refactor with AI agents; strong opinions on when they help vs. hinder
+    \item \textbf{Developer Tooling:} CLI development (Python janitor tools), infrastructure automation, local-first cloud workflows
 \end{itemize}
 
 \section{Projects}
@@ -57,23 +53,28 @@
 \noindent \textbf{RankGuard – Async Transaction Processor \& Leaderboard} \href{https://github.com/SoulByte07/RankGuard}{\faGithub\ GitHub} \\
 \textit{Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest}
 \begin{itemize}
-    \item Built an async FastAPI backend with idempotency keys and per-user concurrency locks across 4 database tables – demonstrates reliable database interaction and process automation.
-    \item Validated with 8 pytest tests covering data integrity, concurrency, and deployment consistency – shows disciplined testing and regression testing practice.
+    \item Built an async FastAPI backend guaranteeing exactly-once transaction processing across 4 tables using idempotency keys and per-user concurrency locks -- core fintech primitive for ledger integrity.
+    \item Implemented materialized rank computation with atomic SQLAlchemy snapshots supporting multi-factor scoring across 3 transaction types (earn, spend, bonus) -- mirrors reconciliation/reporting workloads.
+    \item Containerized with Docker Compose; automated schema migrations via Alembic; validated by 8 pytest tests covering data integrity, concurrency, and deployment consistency.
+    \item Developed with AI coding agents (Cursor/Copilot) end-to-end: scaffolded architecture, generated test matrices, debugged async race conditions -- reduced boilerplate by $\sim$40\% while maintaining correctness.
 \end{itemize}
 
 \vspace{3pt}
 \noindent \textbf{Multi-Cloud Cost Hygiene Automation} \href{https://github.com/SoulByte07/Multi-Cloud-Cost-Hygiene-Automation}{\faGithub\ GitHub} \\
 \textit{LocalStack, Terraform, Python, GitHub Actions, AWS (EC2, EBS, S3, VPC)}
 \begin{itemize}
-    \item Automated detection of 3 categories of idle cloud assets via a Python janitor CLI and GitHub Actions pipeline – illustrates large-scale data processing, cost-analysis modeling, and process automation.
-    \item Standardized infrastructure validation across 7 pipeline stages, reducing manual review overhead and enabling repeatable experimentation.
+    \item Built a local-first cloud cost detection workflow using LocalStack + Terraform, eliminating need for real AWS during development -- enables safe experimentation and CI/CD integration.
+    \item Created a Python janitor CLI detecting 3 categories of idle assets (unattached EBS, stopped EC2, unassociated EIPs) with dry-run safety and Protected-tag skip -- practical DevOps automation for platform teams.
+    \item Standardized infrastructure validation across 7 GitHub Actions pipeline stages automating Terraform plan/apply checks and janitor reporting -- demonstrates deployment pipeline design.
 \end{itemize}
 
 \vspace{3pt}
 \noindent \textbf{AWS Scalable Web Architecture (Vocal4Local Migration)} \href{https://github.com/SoulByte07/AWS-Scalable-Web-Architecture}{\faGithub\ GitHub} \\
 \textit{AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ), Terraform, SOPS}
 \begin{itemize}
-    \item Migrated a legacy monolithic application to a 3-tier AWS architecture with Multi-AZ redundancy and global edge caching – demonstrates scalable infrastructure design, cloud cost-optimization awareness, and architecture diagramming.
+    \item Migrated a legacy monolith to a 3-tier AWS architecture with Multi-AZ redundancy across 2 AZs and global edge caching -- eliminated downtime, latency, data exposure, and traffic surge risks.
+    \item Implemented defense-in-depth network segmentation: isolated app and DB tiers across 3 private subnets behind AWS WAF; used SOPS for encrypted secrets management in GitOps workflow.
+    \item Reduced global page load times via CloudFront edge caching across 400+ PoPs; infrastructure fully codified in Terraform for reproducible, auditable deployments.
 \end{itemize}
 
 \section{Education}
@@ -82,16 +83,15 @@ CGPA: 8.5/10
 
 \section{Certifications}
 \begin{itemize}
-    \item \textbf{NPTEL Gold Medalist -- Cyber Security} (Elite + Gold Medal, Top Percentile) -- NPTEL/IIT; demonstrates rigorous technical discipline and research aptitude.
-    \item \textbf{Software Testing} \& \textbf{Advanced SQL} -- NPTEL \& HackerRank
-    \item \textbf{AI-Powered Cloud Engineer} \& \textbf{AWS Cloud Fundamentals} -- EduSkills Foundation
-    \item \textbf{Google Project Management} -- Coursera
+    \item \textbf{\href{https://certificate.eduskillsfoundation.org/verify/4d6c9ddc4847b75c885f/4d6c9ddc4847b75c885f}{AI-Powered Cloud Engineer}} \& \textbf{\href{https://aictecert.eduskillsfoundation.org/pages/home/verify.php?cert=506c51bebf5346e89556de98be1e44ce}{AWS Cloud Fundamentals}} -- EduSkills Foundation
+    \item \textbf{\href{https://nptel.ac.in/noc/E_Certificate/NPTEL25CS120S65310101810650629}{CyberSecurity}} \& \textbf{\href{https://nptel.ac.in/noc/E_Certificate/NPTEL25CS113S25310089010650629}{Software Testing}} -- NPTEL
+    \item \textbf{\href{https://www.hackerrank.com/certificates/e0bfd3d447c0}{Advanced SQL}} -- HackerRank | \textbf{\href{https://coursera.org/verify/6D9HTS2HRFHG}{Google Project Management}} -- Coursera
 \end{itemize}
 
 \section{Achievements}
 \begin{itemize}
-    \item \textbf{NPTEL Gold Medalist -- Cyber Security}: Elite + Gold Medal (Top Percentile) -- NPTEL/IIT; validates strong analytical foundation and ability to master complex technical domains.
-    \item \textbf{TCS Digital Systems Engineer Offer}: Secured placement through competitive on-campus recruitment; experience with large-scale system design and collaborative engineering.
+    \item \textbf{TCS Digital Systems Engineer Offer:} Secured placement through competitive on-campus recruitment.
+    \item \textbf{NPTEL Gold Medalist -- Cyber Security:} Elite + Gold Medal (Top Percentile) by NPTEL/IIT.
 \end{itemize}
 
 \end{document}
