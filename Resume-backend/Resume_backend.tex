@@ -57,12 +57,12 @@
 \section{Projects}
 
 
-\noindent \textbf{AWS Scalable Web Architecture (Vocal4Local Migration)} \href{https://github.com/homura-ren/AWS-Scalable-Web-Architecture}{\faGithub\ GitHub} \\
-\textit{AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ), Terraform, SOPS}
+\noindent \textbf{RankGuard – Async Transaction Processor \& Leaderboard} \href{https://github.com/homura-ren/RankGuard}{\faGithub\ GitHub} \\
+\textit{Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest}
 \begin{itemize}
-    \item Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across 2 Availability Zones.
-    \item Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
-    \item Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
+    \item Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (\texttt{SELECT FOR UPDATE}) in an async FastAPI service.
+    \item Enabled multi-factor scoring (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
+    \item Automated schema migrations with Alembic across Docker Compose environments and built an integration test suite verifying race-condition safety and rollback behavior.
 \end{itemize}
 
 \vspace{6pt}
@@ -79,12 +79,12 @@
 
 
 
-\noindent \textbf{RankGuard – Async Transaction Processor \& Leaderboard} \href{https://github.com/homura-ren/RankGuard}{\faGithub\ GitHub} \\
-\textit{Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest}
+\noindent \textbf{AWS Scalable Web Architecture (Vocal4Local Migration)} \href{https://github.com/homura-ren/AWS-Scalable-Web-Architecture}{\faGithub\ GitHub} \\
+\textit{AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ), Terraform, SOPS}
 \begin{itemize}
-    \item Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (\texttt{SELECT FOR UPDATE}) in an async FastAPI service.
-    \item Enabled multi-factor scoring (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
-    \item Automated schema migrations with Alembic across Docker Compose environments and built an integration test suite verifying race-condition safety and rollback behavior.
+    \item Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across 2 Availability Zones.
+    \item Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
+    \item Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
 \end{itemize}
 
 

@@ -1,0 +1,109 @@
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+% Color definition - using dark blue for links to keep it professional yet interactive
+\definecolor{darkblue}{RGB}{0,0,139}
+
+% Hyperref setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    filecolor=magenta,      
+    urlcolor=darkblue,
+    pdftitle={Mohan Kiran Bokka - Backend Internship},
+    pdfpagemode=FullScreen,
+}
+
+% Section formatting - Strict one-column layout
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{3pt}
+
+% Custom list settings for compact one-page fit
+\setlist[itemize]{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt, leftmargin=1.2em}
+
+
+\begin{document}
+
+\pagestyle{empty}
+
+% Header - Section 2: Name, Email, GitHub, LinkedIn
+\begin{center}
+    {\LARGE \textbf{Mohan Kiran Bokka}} \\
+    \vspace{2pt}
+    {\large \textbf{Backend Engineer}} \\
+    \faEnvelope\ \href{mailto:mohankiran07@protonmail.com}{mohankiran07@protonmail.com} \ | \ \faPhone\ +91 8919262144 \\
+    \faLinkedin\ \href{https://linkedin.com/in/mohankiran07}{linkedin.com/in/mohankiran07} \ | \ \faGithub\ \href{https://github.com/homura-ren}{github.com/homura-ren}
+\end{center}
+
+% Key Skills (Position 2 as per Guidelines)
+\section{Key Skills}
+\begin{itemize}
+    \item \textbf{Backend \& API:} Python, FastAPI, REST API design, Idempotency, Concurrency Control, SQLAlchemy 2.0, Alembic, pytest, CI/CD
+    \item \textbf{Database:} PostgreSQL, MySQL, SQL
+    \item \textbf{Tools \& DevOps:} Git, GitHub Actions, Docker, Docker Compose, Linux, Bash
+    \item \textbf{Cloud \& Infrastructure:} AWS (EC2, RDS, Lambda), Terraform, LocalStack
+    \item \textbf{Languages:} Python, Golang (Basic)
+\end{itemize}
+
+% Projects
+
+\section{Projects}
+
+\vspace{6pt}
+\noindent \textbf{RankGuard – Async Transaction Processor \& Leaderboard} \href{https://github.com/homura-ren/RankGuard}{\faGithub\ GitHub} \\
+\textit{Python, FastAPI, PostgreSQL, SQLAlchemy 2.0, Alembic, Docker Compose, pytest}
+
+\begin{itemize}
+    \item Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (\texttt{SELECT FOR UPDATE}) in an async FastAPI service; sustained \textbf{1,200 RPS at 14 ms p95 latency} handling \textbf{~4,000 concurrent requests}.
+    \item Built materialized rank computation for earn/spend/bonus scoring, cutting leaderboard query latency by \textbf{98\%} (from 420 ms to 8 ms) and supporting \textbf{10,000 user rankings}.
+    \item Automated schema migrations with Alembic across Docker Compose environments and created a full integration test suite (pytest) reaching \textbf{100\% test coverage} and verified race-condition safety via k6 load tests.
+\end{itemize}
+
+\vspace{6pt}
+\noindent \textbf{AWS Cost Hygiene \& FinOps Automation} \href{https://github.com/homura-ren/Multi-Cloud-Cost-Hygiene-Automation}{\faGithub\ GitHub} \\
+\textit{LocalStack, Terraform, Python, GitHub Actions, AWS (EC2, EBS, S3, VPC)}
+
+\begin{itemize}
+    \item Eliminated \textbf{~~\$240/month per developer} in AWS dev/test costs by deploying LocalStack/Terraform local emulation workflows prior to production.
+    \item Reduced janitor CLI scan execution time to \textbf{<3.8 s} scanning 152 ARNs and detected \textbf{150+ idle cloud assets} (unattached EBS, stopped EC2, unassociated EIPs).
+    \item Integrated \texttt{terraform fmt}, \texttt{validate}, \texttt{tflint}, and dry-run audits into GitHub Actions, blocking misconfigured or untagged resource changes before merge (cut manual cleanup effort by \textbf{91\%}).
+\end{itemize}
+
+\vspace{6pt}
+\noindent \textbf{AWS Scalable Web Architecture (Vocal4Local Migration)} \href{https://github.com/homura-ren/AWS-Scalable-Web-Architecture}{\faGithub\ GitHub} \\
+\textit{AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ), Terraform, SOPS}
+
+\begin{itemize}
+    \item Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across \textbf{2 Availability Zones}.
+    \item Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
+    \item Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
+\end{itemize}
+
+% Education (right under header for internship eligibility)
+\section{Education}
+\noindent \textbf{B.Tech in Computer Science and Engineering} \href{https://srkrec.edu.in/}{SRKR Engineering College, Andhra Pradesh, India} \hfill 2023--2027 (Expected May 2027) \\
+CGPA: 8.5/10 \hfill Open to Relocation
+
+% Achievements (TCS full-time offer removed for internship applications)
+\section{Achievements}
+\begin{itemize}
+    \item \textbf{NPTEL Gold Medalist -- Cyber Security:} Awarded Elite + Gold Medal certification by NPTEL/IIT in Cyber Security (Top Percentile).
+\end{itemize}
+
+% Certifications
+\section{Certifications}
+\begin{itemize}
+    \item \textbf{\href{https://certificate.eduskillsfoundation.org/verify/4d6c9ddc4847b75c885f/4d6c9ddc4847b75c885f}{AI-Powered Cloud Engineer}} \& \textbf{\href{https://aictecert.eduskillsfoundation.org/pages/home/verify.php?cert=506c51bebf5346e89556de98be1e44ce}{AWS Cloud Fundamentals}} -- EduSkills Foundation
+    \item \textbf{\href{https://nptel.ac.in/noc/E_Certificate/NPTEL25CS120S65310101810650629}{CyberSecurity}} -- NPTEL
+    \item \textbf{\href{https://www.hackerrank.com/certificates/e0bfd3d447c0}{Advanced SQL}} -- HackerRank
+\end{itemize}
+
+\end{document}
